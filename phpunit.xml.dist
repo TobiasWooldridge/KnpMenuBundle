@@ -1,20 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         colors="true"
+         bootstrap="vendor/autoload.php"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd">
 
-<phpunit colors="false" bootstrap="vendor/autoload.php">
-    <testsuites>
-        <testsuite name="KnpMenuBundle Test Suite">
-            <directory suffix="Test.php">./Tests/</directory>
-        </testsuite>
-    </testsuites>
+  <testsuites>
+    <testsuite name="KnpMenuBundle Test Suite">
+      <directory>./tests/</directory>
+    </testsuite>
+  </testsuites>
 
-    <filter>
-        <whitelist>
-            <directory>./</directory>
-            <exclude>
-                <directory>./Resources</directory>
-                <directory>./Tests</directory>
-                <directory>./vendor</directory>
-            </exclude>
-        </whitelist>
-    </filter>
+  <source>
+    <include>
+      <directory>./src</directory>
+    </include>
+    <exclude>
+      <directory>./src/Resources</directory>
+    </exclude>
+  </source>
+
 </phpunit>
